@@ -415,7 +415,7 @@ header nav .form i {
   padding-top: var(--section-padding);
   padding-bottom: var(--section-padding);
   text-align: center;
-  background-image: url(İmages/2.png);
+  background-Image: url(İmages/2.png);
   background-size: cover;
   position: relative;
 }
@@ -713,7 +713,7 @@ header nav .form i {
 .footer {
   padding-top: var(--section-padding);
   padding-bottom: var(--section-padding);
-  background-image: url(İmages/3.png);
+  background-Image: url(İmages/3.png);
   background-size: cover;
   position: relative;
   color: white;
