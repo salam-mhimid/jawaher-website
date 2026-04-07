@@ -186,7 +186,7 @@ header nav .form i {
   min-height: 100vh;
   width: 100%;
   background-color: rgb(133, 96, 96);
-  background-image: url(İmages/11.png);
+  background-image: url(Images/11.png);
   background-size: cover;
   position: relative;
   background-position: center;
@@ -297,7 +297,7 @@ header nav .form i {
 /*Start Design*/
 .design {
   position: relative;
-  background-image: url(İmages/44.png);
+  background-image: url(Images/44.png);
   background-size: cover;
   background-position: center;
 }
@@ -415,7 +415,7 @@ header nav .form i {
   padding-top: var(--section-padding);
   padding-bottom: var(--section-padding);
   text-align: center;
-  background-Image: url(İmages/2.png);
+  background-Image: url(Images/2.png);
   background-size: cover;
   position: relative;
 }
@@ -713,7 +713,7 @@ header nav .form i {
 .footer {
   padding-top: var(--section-padding);
   padding-bottom: var(--section-padding);
-  background-Image: url(İmages/3.png);
+  background-Image: url(Images/3.png);
   background-size: cover;
   position: relative;
   color: white;
